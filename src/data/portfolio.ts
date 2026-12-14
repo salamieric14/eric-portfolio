@@ -102,7 +102,7 @@ export const PROJECTS: ProjectItem[] = [
     title: "SentinelGate",
     subtitle: "Multi-Tenant SaaS Client Portal & Security Audit Platform",
     category: "SaaS MVP · Next.js + PostgreSQL/Supabase",
-    status: "Ready to Deploy",
+    status: "Live Demo",
     summary:
       "A production-ready B2B SaaS workspace where teams manage clients, projects, and role-based permissions with an immutable security audit log for every sensitive action.",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "PostgreSQL", "Supabase", "REST API"],
@@ -122,6 +122,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: "Target", value: "B2B SaaS" },
     ],
     repoUrl: "https://github.com/salamieric14/sentinelgate",
+    liveUrl: "https://sentinelgate-ericmani1.vercel.app",
     accent: "emerald",
   },
   {
@@ -130,7 +131,7 @@ export const PROJECTS: ProjectItem[] = [
     title: "BookFlow",
     subtitle: "Full-Stack Service Booking & Commerce Platform",
     category: "Commercial Web App · Next.js + Node.js",
-    status: "Ready to Deploy",
+    status: "Live Demo",
     summary:
       "An end-to-end booking and storefront platform for service businesses featuring live slot availability, instant booking checkout, customer history, and an admin management dashboard.",
     stack: ["Next.js", "TypeScript", "Node.js", "Express", "PostgreSQL", "Tailwind CSS"],
@@ -150,6 +151,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: "Target", value: "SMB & Commerce" },
     ],
     repoUrl: "https://github.com/salamieric14/bookflow",
+    liveUrl: "https://bookflow-ericmani1.vercel.app",
     accent: "indigo",
   },
   {
