@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { MotionProvider, ScrollProgressBar } from "@/components/MotionPrimitives";
 
 export const metadata: Metadata = {
   title: "Eric — Security-First Full-Stack Web Developer",
@@ -28,8 +29,11 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="min-h-screen bg-[#fafafb] text-slate-900 selection:bg-emerald-100 selection:text-emerald-900">
-        {children}
+      <body className="min-h-screen bg-[#f5f5f7] text-[#1d1d1f] selection:bg-[#0071e3]/15 selection:text-[#0071e3]">
+        <MotionProvider>
+          <ScrollProgressBar />
+          {children}
+        </MotionProvider>
       </body>
     </html>
   );
