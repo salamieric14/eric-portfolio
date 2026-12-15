@@ -32,6 +32,12 @@ const ACCENT_MAP = {
     dot: "bg-amber-500",
     domain: "pulsesoc.sec",
   },
+  violet: {
+    badge: "bg-violet-500/10 text-violet-700 border-violet-500/20",
+    headerBg: "from-violet-50/90 via-[#fbfbfd] to-[#f5f5f7]",
+    dot: "bg-violet-500",
+    domain: "docflow-ai.app",
+  },
 };
 
 export function ProjectCard({ project }: { project: ProjectItem }) {
@@ -54,7 +60,7 @@ export function ProjectCard({ project }: { project: ProjectItem }) {
             <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]/90 ring-1 ring-black/10" />
           </div>
           <span className="rounded-full border border-black/[0.06] bg-white/80 px-2.5 py-0.5 font-mono text-[11px] font-medium text-[#6e6e73] backdrop-blur-sm">
-            {accent.domain}
+            {project.domain ?? accent.domain}
           </span>
         </div>
 

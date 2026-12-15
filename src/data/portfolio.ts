@@ -12,7 +12,8 @@ export interface ProjectItem {
   metrics: { label: string; value: string }[];
   repoUrl: string;
   liveUrl?: string;
-  accent: "emerald" | "indigo" | "amber";
+  domain?: string;
+  accent: "emerald" | "indigo" | "amber" | "violet";
 }
 
 export const PROFILE = {
@@ -181,6 +182,42 @@ export const PROJECTS: ProjectItem[] = [
     ],
     repoUrl: "https://github.com/salamieric14/pulsesoc",
     accent: "amber",
+  },
+  {
+    id: "docflow-ai",
+    slug: "docflow-ai",
+    title: "DocFlow AI",
+    subtitle: "Multi-Tenant Document Extraction & Workflow Automation",
+    category: "AI Ops SaaS · Next.js + Python FastAPI",
+    status: "Ready to Deploy",
+    summary:
+      "A multi-tenant invoice and receipt operations platform with drag-and-drop ingestion, split-screen human-in-the-loop review for low-confidence fields, and an IF/THEN workflow rule engine with webhook replay logs.",
+    stack: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Python",
+      "FastAPI",
+      "Pydantic v2",
+    ],
+    highlights: [
+      "Split-screen document viewer (zoomable previews) paired with inline field & line-item editing",
+      "Automatic amber confidence highlighting for extracted fields and line items under 75%",
+      "IF/THEN workflow rule builder with outbound webhook delivery logs and 1-click replay",
+    ],
+    securityControls: [
+      "Strict Admin vs. Member isolation — Members only access their own uploads and have zero access to Admin rules or logs",
+      "Fail-closed FastAPI authentication (401 without valid session header) and server-enforced 403 RBAC checks",
+      "Upload size (<= 10 MB), MIME/extension validation, and Pydantic v2 schema enforcement on all mutations",
+    ],
+    metrics: [
+      { label: "Isolation", value: "Admin / Member" },
+      { label: "Backend", value: "FastAPI + Tests" },
+      { label: "Target", value: "B2B Ops & FinOps" },
+    ],
+    repoUrl: "https://github.com/salamieric14/docflow-ai",
+    domain: "docflow-ai.app",
+    accent: "violet",
   },
 ];
 

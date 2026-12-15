@@ -151,7 +151,7 @@ export default function HomePage() {
                     Featured Projects.
                   </h2>
                   <p className="mt-3 max-w-2xl text-base leading-relaxed text-[#6e6e73]">
-                    Three flagship systems engineered end-to-end — toggle
+                    Four flagship systems engineered end-to-end — toggle
                     between{" "}
                     <span className="font-medium text-[#1d1d1f]">
                       Key Features
@@ -176,7 +176,7 @@ export default function HomePage() {
             </FadeIn>
 
             <StaggerContainer
-              className="mt-12 grid gap-7 lg:grid-cols-3"
+              className="mt-12 grid gap-7 lg:grid-cols-2"
               stagger={0.1}
             >
               {PROJECTS.map((project) => (
