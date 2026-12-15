@@ -189,7 +189,7 @@ export const PROJECTS: ProjectItem[] = [
     title: "DocFlow AI",
     subtitle: "Multi-Tenant Document Extraction & Workflow Automation",
     category: "AI Ops SaaS · Next.js + Python FastAPI",
-    status: "Ready to Deploy",
+    status: "Live Demo",
     summary:
       "A multi-tenant invoice and receipt operations platform with drag-and-drop ingestion, split-screen human-in-the-loop review for low-confidence fields, and an IF/THEN workflow rule engine with webhook replay logs.",
     stack: [
@@ -216,6 +216,7 @@ export const PROJECTS: ProjectItem[] = [
       { label: "Target", value: "B2B Ops & FinOps" },
     ],
     repoUrl: "https://github.com/salamieric14/docflow-ai",
+    liveUrl: "https://docflow-ai-ericmani1.vercel.app",
     domain: "docflow-ai.app",
     accent: "violet",
   },
